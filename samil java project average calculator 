@@ -1,0 +1,28 @@
+import java.util.Scanner; // Kulowetsa kalasi ya Scanner kuti tipeze zolowetsa kuchokera kwa wogwiritsa ntchito
+
+public class AverageCalculator {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in); // Kupanga chinthu cha Scanner kuti titenge zolowetsa kuchokera kwa wogwiritsa ntchito
+
+        // Kufunsa wogwiritsa ntchito kuti alowetse manambala anayi
+        System.out.print("Lowetsani nambala yoyamba: ");
+        double num1 = input.nextDouble();
+
+        System.out.print("Lowetsani nambala yachiwiri: ");
+        double num2 = input.nextDouble();
+
+        System.out.print("Lowetsani nambala yachitatu: ");
+        double num3 = input.nextDouble();
+
+        System.out.print("Lowetsani nambala yachinayi: ");
+        double num4 = input.nextDouble();
+
+        // Kuwerengera avareji ya manambala anayi
+        double average = (num1 + num2 + num3 + num4) / 4;
+
+        // Kuwonetsa zotsatira kwa wogwiritsa ntchito
+        System.out.println("Avareji ya manambala anayi ndi: " + average);
+
+        input.close(); // Kutseka Scanner kuti tisunge mphamvu
+    }
+}
